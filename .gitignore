@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environments
+venv/
+.env
+
+# Airflow & Docker
+logs/
+data/
+postgres_data/
+*.db
+
+# System files
+.DS_Store
+.idea/
+.vscode/
